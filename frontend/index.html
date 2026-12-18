@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRify | QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>sabya_<span>qrify.</span></h1>
+    <button id="themeToggle">day/ night</button>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Turn any link into a QR code.</h2>
+        <p>Generate, customize and download your QR code instantly.</p>
+    </section>
+
+    <section class="generator">
+
+        <div class="settings">
+
+            <label for="url">Website URL</label>
+            <input type="url" id="url" placeholder="https://example.com">
+
+            <label for="qrColor">QR Color</label>
+            <input type="color" id="qrColor" value="#000000">
+
+            <label for="bgColor">Background Color</label>
+            <input type="color" id="bgColor" value="#ffffff">
+
+            <label for="size">QR Size</label>
+            <select id="size">
+                <option value="300">300 × 300</option>
+                <option value="500" selected>500 × 500</option>
+                <option value="800">800 × 800</option>
+                <option value="1000">1000 × 1000</option>
+            </select>
+
+            <label for="logo">Center Logo (Optional)</label>
+            <input type="file" id="logo" accept="image/png,image/jpeg,image/webp">
+
+            <button id="generateBtn">Generate QR Code</button>
+
+            <p id="message"></p>
+        </div>
+
+        <div class="preview">
+
+            <h3>Your QR Code</h3>
+
+            <div class="qrContainer">
+                <img id="qrImage" src="" alt="Your QR code will appear here">
+            </div>
+
+            <button id="downloadBtn" disabled>Download PNG</button>
+            <button id="copyBtn">Copy URL</button>
+
+        </div>
+
+    </section>
+
+    <section class="historySection">
+        <div class="historyHeading">
+            <h2>Recent QR Codes</h2>
+            <button id="clearHistory">Clear History</button>
+        </div>
+
+        <div id="history"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>QRify © 2026 | Built by Sabya</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
