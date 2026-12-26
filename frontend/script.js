@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:5000/generate";
+const API_URL = "https://sabya-qrify-api.onrender.com/generate";
 
 const urlInput = document.getElementById("url");
 const qrColor = document.getElementById("qrColor");
